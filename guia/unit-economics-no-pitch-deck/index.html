@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit economics no pitch deck: CAC, LTV e payback sem maquiagem</title>
+  <meta name="description" content="Como mostrar CAC, LTV e payback no pitch deck sem maquiar: as contas passo a passo, um exemplo com números e seis formas de distorcer que o investidor percebe." />
+  <link rel="canonical" href="https://pitchdeck.com.br/guia/unit-economics-no-pitch-deck" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="#0F4C3A" />
+  <meta name="author" content="PitchDeck by Equity Rio" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Unit economics no pitch deck: CAC, LTV e payback sem maquiagem" />
+  <meta property="og:description" content="Como mostrar CAC, LTV e payback no pitch deck sem maquiar: as contas passo a passo, um exemplo com números e seis formas de distorcer que o investidor percebe." />
+  <meta property="og:url" content="https://pitchdeck.com.br/guia/unit-economics-no-pitch-deck" />
+  <meta property="og:image" content="https://pitchdeck.com.br/favicon-180.png" />
+  <meta property="og:site_name" content="PitchDeck by Equity Rio" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="article:published_time" content="2026-11-30" />
+  <meta property="article:author" content="PitchDeck by Equity Rio" />
+  <meta property="article:section" content="Conceitos no pitch deck" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Unit economics no pitch deck: CAC, LTV e payback sem maquiagem" />
+  <meta name="twitter:description" content="Como mostrar CAC, LTV e payback no pitch deck sem maquiar: as contas passo a passo, um exemplo com números e seis formas de distorcer que o investidor percebe." />
+  <meta name="twitter:image" content="https://pitchdeck.com.br/favicon-180.png" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Unit economics no pitch deck: CAC, LTV e payback sem maquiagem",
+      "description": "Como mostrar CAC, LTV e payback no pitch deck sem maquiar: as contas passo a passo, um exemplo com números e seis formas de distorcer que o investidor percebe.",
+      "image": "https://pitchdeck.com.br/favicon-180.png",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "inLanguage": "pt-BR",
+      "articleSection": "Conceitos no pitch deck",
+      "keywords": "unit economics pitch deck, CAC LTV payback, como calcular CAC, como calcular LTV, payback do CAC, slide de unit economics, métricas startup investidor",
+      "author": {
+        "@type": "Organization",
+        "name": "PitchDeck by Equity Rio",
+        "url": "https://pitchdeck.com.br"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PitchDeck by Equity Rio",
+        "url": "https://pitchdeck.com.br",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pitchdeck.com.br/favicon-180.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pitchdeck.com.br/guia/unit-economics-no-pitch-deck"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pitchdeck.com.br"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guias",
+          "item": "https://pitchdeck.com.br/guia"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Unit economics no pitch deck",
+          "item": "https://pitchdeck.com.br/guia/unit-economics-no-pitch-deck"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que são unit economics em uma startup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "São as contas na menor unidade do negócio, geralmente um cliente: quanto custa conquistá-lo (CAC), quanto sobra do que ele paga depois dos custos de entregar (margem), em quantos meses a margem paga o CAC (payback) e quanto ele rende até sair (LTV). Servem para dizer se crescer é uma boa ideia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é um bom LTV/CAC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uma das referências mais citadas no mercado é de três vezes ou mais, mas não é regra. Depende do setor, do estágio e do payback. Um payback curto com LTV/CAC moderado pode ser mais saudável do que um LTV/CAC alto com payback muito longo, porque devolve o caixa mais rápido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como calcular o CAC corretamente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some todo o gasto de marketing e vendas do período (mídia, salários, comissões, ferramentas e o tempo dos fundadores dedicado a vender) e divida pelo número de clientes novos no mesmo período. Mostre, se puder, o CAC do canal pago separado do dos canais orgânicos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso calcular o LTV se ainda não tenho churn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Só como estimativa, e deve estar marcado assim. Use uma premissa explícita, com a fonte, limite o horizonte a um período realista e diga quando o dado real vai chegar. Um LTV calculado com churn zero tende a ser lido como falta de rigor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Payback deve ser calculado sobre receita ou sobre margem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sobre a margem. Dividir o CAC pela receita faz o payback parecer mais curto do que é, porque ignora os custos de entregar o produto. O investidor costuma refazer a conta com a margem bruta, então é melhor já mostrar assim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto o investidor espera de histórico para aceitar os números?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe um mínimo que valha para todos os casos. No pré-seed, o que se espera é honestidade sobre o que é medido e o que é estimativa, e clareza sobre quando o dado real vai existir. Poucos dados bem explicados ganham de muitos dados mal definidos."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+<style>
+    :root{
+      --bg:#f5f1ea;--bg-elevated:#fff;--bg-card:#faf7f1;--bg-deep:#ede4d4;
+      --border:#d9d2c4;--border-light:#c5bca8;--border-strong:#a89e88;
+      --text:#1a1a1a;--text-muted:#5a5550;--text-faint:#8a8580;
+      --accent:#0f4c3a;--accent-deep:#0a3528;--accent-soft:rgba(15,76,58,0.08);--accent-border:rgba(15,76,58,0.2);
+      --warn:#c08415;--danger:#b03a2e;--ok:#2d7d52;
+      --font-display:"Fraunces","Times New Roman",serif;--font-body:"DM Sans",system-ui,sans-serif;--font-mono:"IBM Plex Mono","Courier New",monospace;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+    body{font-family:var(--font-body);background:var(--bg);color:var(--text);font-size:16px;line-height:1.6;overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+    a{color:inherit}
+    .wrap{max-width:760px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+    @media(min-width:768px){.wrap{padding:0 32px}}
+    .crumb{font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;color:var(--text-faint);padding:32px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+    .crumb a{color:var(--text-faint);text-decoration:none;transition:color .2s}
+    .crumb a:hover{color:var(--accent)}
+    .crumb span{opacity:.5}
+    .a-head{padding:24px 0 8px}
+    .a-cat{display:inline-block;font-family:var(--font-mono);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:4px;padding:5px 11px;margin-bottom:22px}
+    h1.a-title{font-family:var(--font-display);font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.025em;margin-bottom:20px}
+    .a-dek{font-size:clamp(17px,2vw,21px);line-height:1.5;color:var(--text-muted);margin-bottom:28px;font-weight:300}
+    .a-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:13.5px;color:var(--text-muted)}
+    .a-avatar{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:17px;flex-shrink:0}
+    .a-meta b{color:var(--text);font-weight:600}
+    .a-meta .dot{opacity:.4}
+    .a-body{padding:38px 0 8px;font-size:17.5px;line-height:1.72;color:#2a2724}
+    .a-body > p{margin-bottom:22px}
+    .a-body h2{font-family:var(--font-display);font-weight:400;font-size:clamp(25px,3.4vw,33px);line-height:1.12;letter-spacing:-.02em;margin:46px 0 16px;color:var(--text);scroll-margin-top:90px}
+    .a-body h3{font-family:var(--font-body);font-weight:700;font-size:19px;margin:30px 0 10px;color:var(--text)}
+    .a-body a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+    .a-body a:hover{color:var(--accent-deep)}
+    .a-body strong{color:var(--text);font-weight:600}
+    .a-body ul,.a-body ol{margin:0 0 22px;padding-left:0;list-style:none}
+    .a-body ul li,.a-body ol li{position:relative;padding-left:30px;margin-bottom:13px;line-height:1.6}
+    .a-body ul li::before{content:"";position:absolute;left:6px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+    .a-body ol{counter-reset:li}
+    .a-body ol li{counter-increment:li}
+    .a-body ol li::before{content:counter(li);position:absolute;left:0;top:1px;font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);width:22px;height:22px;border-radius:5px;display:flex;align-items:center;justify-content:center}
+    .tldr{background:var(--accent);color:#f3efe6;border-radius:14px;padding:26px 28px;margin:8px 0 30px}
+    .tldr .k{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(243,239,230,.6);margin-bottom:12px;display:block}
+    .tldr p{font-size:17px;line-height:1.6;margin:0;color:#f3efe6}
+    .tldr strong{color:#fff;font-weight:600}
+    .toc{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin:0 0 34px}
+    .toc .k{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);display:block;margin-bottom:10px}
+    .toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+    .toc li{counter-increment:t;font-size:15.5px;padding:5px 0 5px 30px;position:relative;margin:0}
+    .toc li::before{content:counter(t);position:absolute;left:0;top:6px;font-family:var(--font-mono);font-size:11px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);width:20px;height:20px;border-radius:5px;display:flex;align-items:center;justify-content:center}
+    .a-body .toc a{text-decoration:none;color:var(--text)}
+    .a-body .toc a:hover{color:var(--accent)}
+    .callout{background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:20px 24px;margin:8px 0 30px}
+    .callout .k{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;display:block}
+    .callout p{margin:0;font-size:16px;color:var(--text-muted)}
+    .slides{margin:8px 0 30px;border-top:1px solid var(--border)}
+    .slide{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--border)}
+    .slide .num{font-family:var(--font-mono);font-size:13px;font-weight:600;color:var(--accent);flex-shrink:0;width:26px;padding-top:2px}
+    .slide .sb b{display:block;font-size:16.5px;font-weight:700;margin-bottom:3px;color:var(--text)}
+    .slide .sb span{font-size:15px;color:var(--text-muted);line-height:1.55}
+    .tbl-wrap{margin:8px 0 8px;overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:var(--bg-elevated)}
+    .tbl-wrap table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px;line-height:1.5}
+    .tbl-wrap th{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:var(--accent);background:var(--accent-soft);padding:12px 14px;border-bottom:1px solid var(--border)}
+    .tbl-wrap td{padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--text-muted)}
+    .tbl-wrap td:first-child{color:var(--text);font-weight:600}
+    .tbl-wrap tr:last-child td{border-bottom:none}
+    .tbl-leg{font-size:13px;color:var(--text-faint);margin:6px 0 26px}
+    .ex{background:var(--bg-elevated);border:1px dashed var(--border-strong);border-radius:12px;padding:22px 24px;margin:8px 0 30px}
+    .ex .k{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--warn);display:block;margin-bottom:8px}
+    .ex p{margin:0 0 12px;font-size:16px;color:var(--text-muted)}
+    .ex-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--border);font-size:15.5px}
+    .ex-row span{color:var(--text-muted)}
+    .ex-row b{font-family:var(--font-mono);font-size:14.5px;color:var(--text);text-align:right}
+    .ex-nota{margin:12px 0 0!important;font-size:13px!important;color:var(--text-faint)!important}
+    .dado{background:var(--bg-card);border:1px solid var(--accent-border);border-radius:12px;padding:22px 24px;margin:8px 0 30px}
+    .dado .k{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:10px}
+    .dado p{margin:0 0 14px;font-size:16px;color:var(--text-muted)}
+    .dado-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+    .dado-i b{display:block;font-family:var(--font-display);font-weight:400;font-size:38px;line-height:1;color:var(--accent);letter-spacing:-.02em;margin-bottom:6px}
+    .dado-i span{font-size:14px;color:var(--text-muted);line-height:1.4;display:block}
+    .a-body .dado-fonte,.a-body .fonte-nota{font-size:13px;color:var(--text-faint);margin:14px 0 0}
+    .fonte-nota{margin:0 0 22px!important}
+    .faq{margin:10px 0 0}
+    .faq details{border-bottom:1px solid var(--border);padding:6px 0}
+    .faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";font-family:var(--font-mono);color:var(--accent);font-size:20px;flex-shrink:0;transition:transform .2s}
+    .faq details[open] summary::after{content:"–"}
+    .faq details p{padding:0 0 18px;color:var(--text-muted);font-size:16px;line-height:1.65}
+    .cta-box{background:linear-gradient(160deg,#fff 0%,#f7f2ea 100%);border:1px solid var(--border);border-radius:18px;padding:36px 32px;margin:48px 0;text-align:center;box-shadow:0 24px 50px -24px rgba(15,76,58,.2)}
+    .cta-box .k{font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;display:block}
+    .cta-box h3{font-family:var(--font-display);font-weight:400;font-size:clamp(24px,3.4vw,32px);line-height:1.12;letter-spacing:-.02em;margin-bottom:12px}
+    .cta-box p{color:var(--text-muted);font-size:16px;max-width:480px;margin:0 auto 24px}
+    .cta-btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;padding:16px 28px;border-radius:10px;transition:all .2s}
+    .cta-btn:hover{background:var(--accent-deep);transform:translateY(-2px);box-shadow:0 12px 26px -10px rgba(15,76,58,.45)}
+    .a-body a.cta-btn,.a-body a.cta-btn:hover{color:#fff;text-decoration:none}
+    .cta-sub{margin-top:14px;font-size:13px;color:var(--text-faint)}
+    .cta-sub a{color:var(--accent)}
+    .rel{margin:44px 0 0}
+    .rel h2{margin-top:0!important}
+    .rel-grid{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:640px){.rel-grid{grid-template-columns:1fr 1fr}}
+    .a-body a.rel-card{display:block;text-decoration:none;color:var(--text);background:var(--bg-elevated);border:1px solid var(--border);border-radius:12px;padding:16px 18px;transition:border-color .2s,transform .2s}
+    .a-body a.rel-card:hover{border-color:var(--accent-border);transform:translateY(-2px);color:var(--text)}
+    .rel-card .t{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px}
+    .rel-card b{font-size:15.5px;line-height:1.35;font-weight:600}
+    .a-foot{padding:30px 0 10px;border-top:1px solid var(--border);margin-top:40px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+    .tag{font-family:var(--font-mono);font-size:12px;color:var(--text-muted);background:var(--bg-deep);border-radius:5px;padding:5px 11px}
+    .share-line{font-size:14px;color:var(--text-faint)}
+    .spacer{height:40px}
+    .draft-banner{position:sticky;top:0;z-index:99;background:#7a2a1f;color:#fff;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;text-align:center;padding:8px 12px}
+    .hub-grid{display:grid;gap:14px;margin:8px 0 30px}
+    .a-body a.hub-card{display:block;text-decoration:none;color:var(--text);background:var(--bg-elevated);border:1px solid var(--border);border-radius:14px;padding:20px 22px;transition:border-color .2s,transform .2s}
+    .a-body a.hub-card:hover{border-color:var(--accent-border);transform:translateY(-2px);color:var(--text)}
+    .hub-card b{display:block;font-family:var(--font-display);font-weight:400;font-size:21px;line-height:1.2;letter-spacing:-.01em;margin-bottom:6px}
+    .hub-card span{font-size:14.5px;color:var(--text-muted);line-height:1.5;display:block}
+  </style></head>
+<body>
+
+  <main>
+    <div class="wrap">
+
+      <div class="crumb" aria-label="Trilha de navegação">
+        <a href="/">Início</a><span>›</span><a href="/guia">Guias</a><span>›</span>Unit economics no pitch deck
+      </div>
+
+      <div class="a-head">
+        <span class="a-cat">Conceitos no pitch deck</span>
+        <h1 class="a-title">Unit economics no pitch deck: CAC, LTV e payback sem maquiagem</h1>
+        <p class="a-dek">Unit economics é a conta de quanto custa ganhar um cliente e quanto ele devolve. O investidor refaz essa conta sozinho, e desconta qualquer número que não consegue reproduzir. Veja como mostrá-la de um jeito que resiste.</p>
+        <div class="a-meta">
+          <div class="a-avatar">P</div>
+          <div><b>Equipe do PitchDeck</b> · operado pela NVESTOR</div>
+          <span class="dot">·</span>
+          <span>30/nov/2026</span>
+          <span class="dot">·</span>
+          <span>10 min de leitura</span>
+        </div>
+      </div>
+
+      <article class="a-body">
+
+        <div class="tldr"><span class="k">Resumo direto</span><p>Unit economics são quatro contas encadeadas: <strong>CAC</strong> (custo de ganhar um cliente, com todos os custos), <strong>margem mensal por cliente</strong>, <strong>payback</strong> (meses para a margem pagar o CAC) e <strong>LTV</strong> (margem total que o cliente deixa até sair). O investidor refaz tudo; por isso mostre as definições, use a margem e não a receita, calcule com o churn observado e não com o desejado, e marque como estimativa o que ainda não tem histórico. Número simples e reproduzível vale mais do que número bonito.</p></div>
+
+        <div class="toc"><span class="k">Neste guia</span><ol><li><a href="#o-que-o-investidor-quer-ver-nos-unit-economics">O que o investidor quer ver nos unit economics</a></li><li><a href="#as-quatro-contas-passo-a-passo">As quatro contas, passo a passo</a></li><li><a href="#um-exemplo-com-numeros">Um exemplo com números</a></li><li><a href="#seis-jeitos-de-distorcer-cac-e-ltv-e-como-o-investidor-percebe">Seis jeitos de distorcer CAC e LTV, e como o investidor percebe</a></li><li><a href="#o-que-entra-no-custo-a-lista-que-o-investidor-soma">O que entra no custo: a lista que o investidor soma</a></li><li><a href="#quando-voce-ainda-nao-tem-dados">Quando você ainda não tem dados</a></li><li><a href="#os-erros-mais-comuns-ao-mostrar-unit-economics">Os erros mais comuns ao mostrar unit economics</a></li></ol></div>
+
+        <h2 id="o-que-o-investidor-quer-ver-nos-unit-economics">O que o investidor quer ver nos unit economics</h2><p>Unit economics é a análise do negócio na menor unidade que dá para medir, geralmente <strong>um cliente</strong>: quanto custa conquistá-lo, quanto ele paga, quanto sobra depois dos custos de entregar o produto e por quanto tempo ele fica. Se a conta de um cliente não fecha, vender mais só aumenta o prejuízo.</p><p>O investidor olha para esses números por um motivo prático: eles dizem se <strong>crescer é uma boa ideia</strong>. Uma empresa com unit economics saudáveis pode usar o dinheiro captado para acelerar. Uma com unit economics ruins queima o dinheiro tentando crescer e precisa de outra rodada para sobreviver ao primeiro erro.</p><p>O problema é que a conta aceita muitas escolhas, e cada escolha muda o resultado. Por isso a regra deste guia é simples: <strong>mostre a conta, a definição de cada termo e a premissa que você usou</strong>. Quem faz isso ganha credibilidade mesmo com números modestos.</p><h2 id="as-quatro-contas-passo-a-passo">As quatro contas, passo a passo</h2><div class="slides"><div class="slide"><div class="num">01</div><div class="sb"><b>CAC: custo de aquisição de cliente</b><span>Some todo o gasto de marketing e de vendas do período (mídia, salários e comissões da equipe comercial, ferramentas, parte proporcional do que o fundador dedica a vender) e divida pelo número de clientes novos no mesmo período.</span></div></div><div class="slide"><div class="num">02</div><div class="sb"><b>Margem mensal por cliente</b><span>O valor que o cliente paga por mês, vezes a margem bruta, que é o que sobra depois dos custos diretos de entregar (infraestrutura, suporte, meios de pagamento, impostos sobre a receita).</span></div></div><div class="slide"><div class="num">03</div><div class="sb"><b>Payback do CAC</b><span>O CAC dividido pela margem mensal por cliente. Responde: em quantos meses o cliente devolve o que custou para ser conquistado? Quanto menor, menos caixa a empresa precisa para crescer.</span></div></div><div class="slide"><div class="num">04</div><div class="sb"><b>LTV: valor do cliente ao longo do tempo</b><span>A margem mensal dividida pelo churn mensal (percentual de clientes que cancelam por mês). É a margem total que se espera obter do cliente até ele sair. Usa-se a margem, nunca a receita.</span></div></div></div><p>A relação entre LTV e CAC é a mais citada: uma das referências mais conhecidas no mercado de venture é que o LTV seja pelo menos três vezes o CAC. É uma referência, não uma lei: depende do setor, do estágio e do prazo de payback. Um negócio com payback curto e LTV/CAC menor pode ser melhor do que o contrário, porque devolve o caixa mais rápido.</p><h2 id="um-exemplo-com-numeros">Um exemplo com números</h2><p>As contas ficam mais claras com números. O exemplo abaixo usa uma empresa fictícia de software para clínicas, com valores inventados só para mostrar o encadeamento. Troque pelas suas premissas e refaça.</p><div class="ex"><span class="k">Exemplo ilustrativo · empresa fictícia</span><p>Software de agendamento e cobrança para clínicas, em um trimestre.</p><div class="ex-rows"><div class="ex-row"><span>Mensalidade por cliente</span><b>R$ 400</b></div><div class="ex-row"><span>Margem bruta</span><b>75%, ou R$ 300 por cliente por mês</b></div><div class="ex-row"><span>Gasto de marketing e vendas no trimestre (tudo incluído)</span><b>R$ 36.000</b></div><div class="ex-row"><span>Clientes novos no trimestre</span><b>15</b></div><div class="ex-row"><span>CAC (36.000 ÷ 15)</span><b>R$ 2.400</b></div><div class="ex-row"><span>Payback (2.400 ÷ 300)</span><b>8 meses</b></div><div class="ex-row"><span>Churn mensal de clientes</span><b>3%, ou vida média de cerca de 33 meses</b></div><div class="ex-row"><span>LTV sobre a margem (300 ÷ 0,03)</span><b>R$ 10.000</b></div><div class="ex-row"><span>LTV ÷ CAC (10.000 ÷ 2.400)</span><b>cerca de 4,2 vezes</b></div></div><p class="ex-nota">Valores inventados para ilustrar o raciocínio. Não representam nenhuma empresa real nem referência de mercado.</p></div><p>Repare que o payback de <strong>8 meses</strong> significa que a empresa só começa a ter lucro sobre cada cliente depois do oitavo mês. Se ela tivesse usado a mensalidade inteira (400) no lugar da margem (300), o payback pareceria de 6 meses, um quarto menor, sem que nada tivesse mudado na empresa. É assim que a maquiagem entra, quase sempre sem má intenção.</p><h2 id="seis-jeitos-de-distorcer-cac-e-ltv-e-como-o-investidor-percebe">Seis jeitos de distorcer CAC e LTV, e como o investidor percebe</h2><p>O investidor já viu todas as formas abaixo. Se você usa alguma, ele a identifica pelo número que não bate com o resto do deck. Se não usa, vale mostrar a definição para ficar claro.</p><div class="tbl-wrap"><table><thead><tr><th>Distorção</th><th>Como acontece</th><th>Como o investidor percebe</th><th>O que fazer</th></tr></thead><tbody><tr><td>CAC só com mídia</td><td>Deixar de fora salário de vendedores, comissões e o tempo do fundador</td><td>Soma o que falta com base no seu organograma e recalcula</td><td>Mostrar o CAC completo; se quiser, mostrar também o CAC só de mídia, com os dois rótulados</td></tr><tr><td>Payback sobre a receita</td><td>Dividir o CAC pelo valor cobrado, e não pela margem</td><td>Pergunta qual é a margem bruta e refaz a conta</td><td>Calcular sempre sobre a margem mensal por cliente</td></tr><tr><td>LTV com churn muito baixo</td><td>Usar um churn de poucos meses de vida do produto, quando quase ninguém cancelou</td><td>Percebe que a base é jovem demais para ter churn confiável</td><td>Usar o churn observado, dizer o tamanho da base e limitar o horizonte do LTV a um período realista</td></tr><tr><td>CAC misturado (blended)</td><td>Dividir o gasto pelo total de clientes, incluindo os que chegaram por indicação, sem custo de aquisição</td><td>Pergunta quanto custa o cliente que vem de mídia paga</td><td>Separar o CAC do canal pago do CAC dos canais orgânicos</td></tr><tr><td>LTV com receita de implantação</td><td>Somar receita única de implantação ou treinamento ao valor recorrente do cliente</td><td>Pergunta o que é recorrente e o que é pontual</td><td>Calcular o LTV sobre a margem recorrente, e tratar implantação à parte</td></tr><tr><td>Ticket médio puxado por exceções</td><td>Usar a média de um conjunto em que um cliente grande eleva o resultado</td><td>Pede a mediana ou a distribuição por faixa de cliente</td><td>Mostrar a mediana e a faixa do cliente típico, além da média</td></tr></tbody></table></div><p>Em todos os casos, a correção é a mesma: <strong>definição escrita, premissa visível e um número que se reproduz</strong>. Se o investidor chegar ao mesmo resultado com a sua explicação, a confiança sobe; se chegar a outro, o deck inteiro passa a ser lido com desconto.</p><h2 id="o-que-entra-no-custo-a-lista-que-o-investidor-soma">O que entra no custo: a lista que o investidor soma</h2><p>A discussão mais frequente sobre unit economics é o que entra no CAC e na margem. A lista abaixo é a que costuma ser somada por quem lê o seu deck, e conhecê-la ajuda a antecipar a conversa.</p><ul><li><strong>No CAC:</strong> mídia paga, ferramentas de marketing e vendas, salários e encargos de quem vende ou apoia a venda, comissões, eventos e viagens comerciais, e a parte do tempo dos fundadores dedicada a vender.</li><li><strong>Na margem bruta:</strong> hospedagem e infraestrutura por cliente, suporte e atendimento, taxas de meios de pagamento (cartão, boleto, Pix), impostos sobre a receita e custos de licenças de terceiros usadas na entrega.</li><li><strong>Fora dos dois:</strong> desenvolvimento do produto e despesas gerais, que entram no resultado da empresa, e não no custo de um cliente adicional.</li></ul><p>No Brasil, dois itens costumam ser esquecidos: o <strong>imposto sobre a receita</strong>, que reduz o que de fato sobra, e a <strong>taxa do meio de pagamento</strong>, que pode pesar mais em tickets pequenos. Para o setor financeiro, o cálculo muda ainda mais, por causa de perda de crédito e custo de funding; veja o guia de <a href="/guia/pitch-deck-de-fintech">pitch deck de fintech</a>.</p><h2 id="quando-voce-ainda-nao-tem-dados">Quando você ainda não tem dados</h2><p>No pré-seed, muita empresa tem poucos clientes e nenhum histórico de churn. Nesse caso, não mostrar unit economics é pior do que mostrar uma versão honesta e provisória. O que funciona:</p><ol><li><strong>Marque como estimativa.</strong> Escreva “estimativa” no slide e liste as premissas, com a fonte de cada uma (conversa com clientes, piloto, benchmark do setor com nome e ano).</li><li><strong>Mostre o que já é medido.</strong> Mesmo com cinco clientes, dá para mostrar o ticket médio real, a margem bruta real e o tempo de venda. Isso vale mais do que uma projeção bonita.</li><li><strong>Diga qual dado vai chegar e quando.</strong> Por exemplo: “o churn confiável só aparece depois de seis meses de base; em março teremos a primeira medida”.</li><li><strong>Faça um cenário conservador.</strong> O investidor reconhece quem escolhe o caso pessimista como ponto de partida.</li></ol><p>Os unit economics ligam o resto do deck: ajudam a sustentar o <a href="/guia/go-to-market-no-pitch-deck">slide de go-to-market</a>, validam o plano de uso dos recursos e dão base às projeções. Para ver como o valor da empresa se relaciona com esses números, use a <a href="/calculadora-de-valuation">calculadora de valuation</a> e leia o guia de <a href="/insights/valuation-startup-early-stage">valuation de startup early-stage</a>.</p><h2 id="os-erros-mais-comuns-ao-mostrar-unit-economics">Os erros mais comuns ao mostrar unit economics</h2><ol><li><strong>Misturar receita e margem.</strong> É a origem da maioria dos paybacks otimistas demais.</li><li><strong>Usar o melhor mês.</strong> Um mês excepcional não é a unidade econômica da empresa.</li><li><strong>Não dizer a definição.</strong> Sem ela, o investidor assume a mais pessimista.</li><li><strong>Tratar LTV como certo.</strong> É uma projeção sobre churn; diga o horizonte e a incerteza.</li><li><strong>Esquecer o tempo do fundador.</strong> Se ele é o único vendedor, o CAC real é maior do que o do slide.</li><li><strong>Não ligar com o caixa.</strong> Um payback de 18 meses pode ser bom no papel e inviável para o caixa da empresa. Mostre quanto de caixa cada cliente consome até devolver o investimento.</li></ol>
+
+        
+
+        <div class="cta-box"><span class="k">Nota do Deck · grátis</span><h3>Quer saber se os números do seu deck se sustentam?</h3><p>Envie o PDF do deck pelo WhatsApp e receba em cerca de 1 minuto a nota do deck, o veredito de prontidão e os problemas críticos, a partir dos critérios que os fundos brasileiros publicam.</p><a class="cta-btn" href="https://wa.me/552131960982?text=%5BREF%3A%20seo-unit-economics-no-pitch-deck%5D%20Oi!%20Quero%20a%20nota%20gr%C3%A1tis%20do%20meu%20pitch%20deck.">Mandar meu deck no WhatsApp</a><p class="cta-sub">Resposta em cerca de 1 minuto, no WhatsApp. Prefere começar pelo valor da empresa? <a href="/calculadora-de-valuation?ref=calc-seo-unit-economics-no-pitch-deck">Use a calculadora de valuation</a>.</p></div>
+
+        <h2 id="perguntas-frequentes">Perguntas frequentes</h2><div class="faq"><details><summary>O que são unit economics em uma startup?</summary><p>São as contas na menor unidade do negócio, geralmente um cliente: quanto custa conquistá-lo (CAC), quanto sobra do que ele paga depois dos custos de entregar (margem), em quantos meses a margem paga o CAC (payback) e quanto ele rende até sair (LTV). Servem para dizer se crescer é uma boa ideia.</p></details><details><summary>Qual é um bom LTV/CAC?</summary><p>Uma das referências mais citadas no mercado é de três vezes ou mais, mas não é regra. Depende do setor, do estágio e do payback. Um payback curto com LTV/CAC moderado pode ser mais saudável do que um LTV/CAC alto com payback muito longo, porque devolve o caixa mais rápido.</p></details><details><summary>Como calcular o CAC corretamente?</summary><p>Some todo o gasto de marketing e vendas do período (mídia, salários, comissões, ferramentas e o tempo dos fundadores dedicado a vender) e divida pelo número de clientes novos no mesmo período. Mostre, se puder, o CAC do canal pago separado do dos canais orgânicos.</p></details><details><summary>Posso calcular o LTV se ainda não tenho churn?</summary><p>Só como estimativa, e deve estar marcado assim. Use uma premissa explícita, com a fonte, limite o horizonte a um período realista e diga quando o dado real vai chegar. Um LTV calculado com churn zero tende a ser lido como falta de rigor.</p></details><details><summary>Payback deve ser calculado sobre receita ou sobre margem?</summary><p>Sobre a margem. Dividir o CAC pela receita faz o payback parecer mais curto do que é, porque ignora os custos de entregar o produto. O investidor costuma refazer a conta com a margem bruta, então é melhor já mostrar assim.</p></details><details><summary>Quanto o investidor espera de histórico para aceitar os números?</summary><p>Não existe um mínimo que valha para todos os casos. No pré-seed, o que se espera é honestidade sobre o que é medido e o que é estimativa, e clareza sobre quando o dado real vai existir. Poucos dados bem explicados ganham de muitos dados mal definidos.</p></details></div>
+
+        <div class="rel"><h2>Para ler em seguida</h2><div class="rel-grid"><a class="rel-card" href="/insights/slide-de-tracao-poucos-numeros"><span class="t">Insights</span><b>Slide de tração: o que mostrar quando você ainda tem poucos números</b></a><a class="rel-card" href="/insights/valuation-startup-early-stage"><span class="t">Insights</span><b>Valuation de startup early-stage: por que múltiplo não basta</b></a><a class="rel-card" href="/insights/use-of-funds-pitch-deck"><span class="t">Insights</span><b>Use of funds: como mostrar no que o dinheiro vai ser gasto</b></a><a class="rel-card" href="/insights/quanto-captar-pre-seed"><span class="t">Insights</span><b>Quanto captar no pré-seed: como definir o tamanho da rodada</b></a><a class="rel-card" href="/guia/go-to-market-no-pitch-deck"><span class="t">Guia</span><b>Go-to-market no pitch deck: como mostrar que você sabe vender</b></a><a class="rel-card" href="/guia/pitch-deck-de-saas"><span class="t">Guia</span><b>Pitch deck de SaaS: métricas, estrutura e erros comuns</b></a><a class="rel-card" href="/guia/pitch-deck-de-fintech"><span class="t">Guia</span><b>Pitch deck de fintech: o que incluir e o que o investidor cobra</b></a><a class="rel-card" href="/calculadora-de-valuation?ref=calc-seo-unit-economics-no-pitch-deck"><span class="t">Ferramenta grátis</span><b>Calculadora de valuation: 6 métodos, resultado na hora</b></a></div></div>
+
+        <div class="a-foot"><div class="tags"><span class="tag">#unit-economics</span><span class="tag">#CAC</span><span class="tag">#LTV</span><span class="tag">#payback</span></div><p class="share-line">Guia da Equipe do <b>PitchDeck</b>, serviço operado pela NVESTOR. É conteúdo educativo: não é recomendação de investimento nem promessa de captação. A NVESTOR e a Equity Rio não distribuem nem intermedeiam valores mobiliários.</p></div>
+
+      </article>
+    </div>
+    <div class="spacer"></div>
+  </main>
+
+  <script src="/site-chrome.js" defer></script>
+</body>
+</html>
