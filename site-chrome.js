@@ -154,7 +154,7 @@
   '<footer class="pdc-footer"><div class="pdc-container">'
   + '<div class="pdc-finner">'
     + '<div class="pdc-fbrand"><em>Pitch</em>Deck</div>'
-    + '<div class="pdc-fmeta"><a href="mailto:contato@pitchdeck.com.br">contato@pitchdeck.com.br</a> &nbsp;·&nbsp; <a href="https://wa.me/552131960982" target="_blank" rel="noopener">+55 21 3196-0982</a> &nbsp;·&nbsp; Construído no Rio de Janeiro 🇧🇷</div>'
+    + '<div class="pdc-fmeta"><a href="mailto:contato@pitchdeck.com.br">contato@pitchdeck.com.br</a> &nbsp;·&nbsp; <a href="https://wa.me/552131960982?text=Oi!%20Quero%20falar%20com%20a%20equipe%20do%20PitchDeck.%20%5BREF%3A%20site-footer-fone%5D" target="_blank" rel="noopener">+55 21 3196-0982</a> &nbsp;·&nbsp; Construído no Rio de Janeiro 🇧🇷</div>'
   + '</div>'
   + '<nav class="pdc-fnav" aria-label="Links do rodapé"><a href="/insights">Insights</a><a href="/b2b">Para casas de investimento</a><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav>'
   + '<div class="pdc-flegal">'
@@ -217,6 +217,11 @@
         +'<span class="pdc-mm-group">Para quem investe</span>'+inv.map(rowE).join('')
         +'<a class="pdc-macc-all" href="/servicos">Ver todos os serviços →</a>';
     });
+  }
+
+  /* origem da visita (1º toque) + Vercel Web Analytics: um arquivo só, carregado em toda página que usa este chrome */
+  if(!window.PDOrigem && !document.querySelector('script[src*="pd-origem.js"]')){
+    var po=document.createElement('script'); po.src='/pd-origem.js'; po.defer=true; document.head.appendChild(po);
   }
 
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
